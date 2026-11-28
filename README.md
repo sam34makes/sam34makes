@@ -30,6 +30,20 @@ configuration values.
 **Contributions welcome:** bug reports with fake `.env` files, docs fixes, and
 ideas from the [roadmap](https://github.com/sam34makes/dotenv-audit-kit/blob/main/ROADMAP.md).
 
+### [ClinicalKit](https://github.com/sam34makes/ClinicalKit)
+
+Tested, cited medical calculators for Swift: BMI, eGFR (CKD-EPI 2021),
+Glasgow Coma Scale, CHA₂DS₂-VASc / CHA₂DS₂-VA and mean arterial pressure.
+Zero dependencies, with a cited source and reference-value tests for each formula.
+It's where my two worlds meet: medicine and iOS development.
+
+```swift
+.package(url: "https://github.com/sam34makes/ClinicalKit", from: "0.1.0")
+```
+
+For education and prototyping, not clinical use. Corrections with a cited
+source are very welcome.
+
 ## 🌱 How I work in open source
 
 - One focused change per pull request, with tests and clear docs
