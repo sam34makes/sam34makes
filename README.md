@@ -32,17 +32,19 @@ ideas from the [roadmap](https://github.com/sam34makes/dotenv-audit-kit/blob/mai
 
 ### [ClinicalKit](https://github.com/sam34makes/ClinicalKit)
 
-Tested, cited medical calculators for Swift: BMI, eGFR (CKD-EPI 2021),
-Glasgow Coma Scale, CHA₂DS₂-VASc / CHA₂DS₂-VA and mean arterial pressure.
-Zero dependencies, with a cited source and reference-value tests for each formula.
-It's where my two worlds meet: medicine and iOS development.
+Tested, cited medical calculators for Swift: **11 calculators** across kidney,
+heart and acute care, including eGFR (CKD-EPI 2021), QTc (Bazett, Fridericia,
+Framingham), Cockcroft-Gault, CURB-65, Wells PE, qSOFA, Glasgow Coma Scale and
+CHA₂DS₂-VASc. Every DOI is checked against Crossref, and 36 reference-value tests
+run on macOS and Linux. It's where my two worlds meet: medicine and iOS development.
 
 ```swift
-.package(url: "https://github.com/sam34makes/ClinicalKit", from: "0.1.0")
+.package(url: "https://github.com/sam34makes/ClinicalKit", from: "0.2.0")
 ```
 
-For education and prototyping, not clinical use. Corrections with a cited
-source are very welcome.
+- Latest release: [v0.2.0](https://github.com/sam34makes/ClinicalKit/releases/tag/v0.2.0)
+- For education and prototyping, not clinical use. Corrections with a cited
+  source are very welcome.
 
 ## 🌱 How I work in open source
 
