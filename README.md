@@ -1,13 +1,44 @@
-# Hi, I'm Sam 👋
+# Hi, I'm Amir (Sam) 👋
 
-**Open-source learner and maintainer.** I build small, well-tested developer
-tools in public, and I'm learning how healthy open-source projects are run:
-issues, reviews, releases and docs people can actually use.
+**Medical student working on AI evaluation and health software.** I test whether
+AI gives safe medical answers across languages, and I build small, well-tested
+tools in public.
 
-Medical student · first-year Apple Developer Academy student · learning AI and
-prompt engineering · former surgical technologist and data analysis student.
+Medicine and Surgery at the University of Campania "Luigi Vanvitelli" ·
+Apple Developer Academy student · former surgical technologist · Naples, Italy
 
-## 🛠️ Open-source work
+**Languages:** Persian (native) · English (fluent) · Italian (intermediate)
+
+**Open to:** AI evaluation and training work, health-tech internships, and
+Persian or medical review of AI output.
+
+## 🛠️ Projects
+
+### [MedSafety-Drift](https://github.com/sam34makes/medsafety-drift)
+
+Does a language model stay medically safe when the same patient asks in English,
+Persian or Italian? 60 synthetic cases in three languages, scoring rubrics, paired
+statistics and a command-line tool.
+
+- Shows which urgent cases a model missed in each language, beyond the average score
+- Research preview: no real model results or physician review yet
+- **Help wanted:** physicians and native Italian speakers to review cases
+
+### [ClinicalKit](https://github.com/sam34makes/ClinicalKit)
+
+Tested, cited medical calculators for Swift: **11 calculators** across kidney,
+heart and acute care, including eGFR (CKD-EPI 2021), QTc (Bazett, Fridericia,
+Framingham), Cockcroft-Gault, CURB-65, Wells PE, qSOFA, Glasgow Coma Scale and
+CHA₂DS₂-VASc. Every DOI is checked against Crossref, and 36 reference-value tests
+run on macOS and Linux. It's where my two worlds meet: medicine and iOS development.
+
+```swift
+.package(url: "https://github.com/sam34makes/ClinicalKit", from: "0.2.0")
+```
+
+- Latest release: [v0.2.0](https://github.com/sam34makes/ClinicalKit/releases/tag/v0.2.0)
+- For education and prototyping, not clinical use. Corrections with a cited
+  source are very welcome.
 
 ### [dotenv-audit-kit](https://github.com/sam34makes/dotenv-audit-kit)
 
@@ -30,22 +61,6 @@ configuration values.
 **Contributions welcome:** bug reports with fake `.env` files, docs fixes, and
 ideas from the [roadmap](https://github.com/sam34makes/dotenv-audit-kit/blob/main/ROADMAP.md).
 
-### [ClinicalKit](https://github.com/sam34makes/ClinicalKit)
-
-Tested, cited medical calculators for Swift: **11 calculators** across kidney,
-heart and acute care, including eGFR (CKD-EPI 2021), QTc (Bazett, Fridericia,
-Framingham), Cockcroft-Gault, CURB-65, Wells PE, qSOFA, Glasgow Coma Scale and
-CHA₂DS₂-VASc. Every DOI is checked against Crossref, and 36 reference-value tests
-run on macOS and Linux. It's where my two worlds meet: medicine and iOS development.
-
-```swift
-.package(url: "https://github.com/sam34makes/ClinicalKit", from: "0.2.0")
-```
-
-- Latest release: [v0.2.0](https://github.com/sam34makes/ClinicalKit/releases/tag/v0.2.0)
-- For education and prototyping, not clinical use. Corrections with a cited
-  source are very welcome.
-
 ## 🌱 How I work in open source
 
 - One focused change per pull request, with tests and clear docs
@@ -56,8 +71,8 @@ run on macOS and Linux. It's where my two worlds meet: medicine and iOS developm
 
 ## 📚 What I'm learning
 
-Python tooling · testing and CI · Swift and SwiftUI at the Academy ·
-app and web design and deployment · AI and prompt engineering
+Evaluating language models · Python tooling, testing and CI · Swift and SwiftUI ·
+prompt engineering · FHIR health data
 
 ## 🤝 Connect
 
