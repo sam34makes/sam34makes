@@ -24,6 +24,15 @@ statistics and a command-line tool.
 - Research preview: no real model results or physician review yet
 - **Help wanted:** physicians and native Italian speakers to review cases
 
+### [DoseDiff](https://github.com/sam34makes/dosediff)
+
+Did the translation keep the dose? A Python tool with no dependencies that flags
+doses, units and numbers changed between English, Persian and Italian.
+
+- `1.000 mg` is 1 mg in English and 1000 mg in Italian. DoseDiff catches that
+- Second test round, 120 unseen synthetic pairs: 55 of 60 planted errors caught, with
+  4 false alarms on 60 correct translations
+
 ### [ClinicalKit](https://github.com/sam34makes/ClinicalKit)
 
 Tested, cited medical calculators for Swift: **11 calculators** across kidney,
