@@ -33,6 +33,31 @@ doses, units and numbers changed between English, Persian and Italian.
 - Second test round, 120 unseen synthetic pairs: 55 of 60 planted errors caught, with
   4 false alarms on 60 correct translations
 
+### [numglot](https://github.com/sam34makes/numglot)
+
+Can your LLM grader read `2,5` and `۴۲`? A Python tool that tests whether the code
+marking AI answers can read numbers written in 15 languages.
+
+- Tested graders from 7 published evaluation tools on 2,080 cases
+- In 5 of the 7, a grader scores 0 out of 250 when correct MGSM answers use Bengali or
+  Thai digits, and 250 when the same answers use English digits
+
+### [LabDiff](https://github.com/sam34makes/LabDiff)
+
+Did the lab results survive the export? Compares two HL7 FHIR R4 files and reports lost
+`<` signs, unit changes and missing reference ranges.
+**[Try the live demo](https://sam34makes.github.io/LabDiff/labdiff.html)**
+
+- Runs in the browser or on the command line
+- Tested with synthetic data only, and not for clinical use
+
+### [polyreadme](https://github.com/sam34makes/polyreadme)
+
+Is your translated README out of date? A Python tool and GitHub Action that compares a
+README with its translations: commands, versions, links and code.
+
+- Final test on 80 unseen projects: 343 of 366 planted errors caught
+
 ### [ClinicalKit](https://github.com/sam34makes/ClinicalKit)
 
 Tested, cited medical calculators for Swift: **11 calculators** across kidney,
