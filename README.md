@@ -12,6 +12,16 @@ Apple Developer Academy student · former surgical technologist · Naples, Italy
 **Open to:** AI evaluation and training work, health-tech internships, and
 Persian or medical review of AI output.
 
+## 📄 Paper
+
+**[When the Grader Misreads the Dose](https://doi.org/10.5281/zenodo.25617261)** (preprint,
+December 2026, not peer reviewed)
+
+Three language models got every dose right, and many were still marked wrong. In Italian, six of
+nine published grader setups accepted only 19 of 60 correct answers, because the answers used a
+decimal comma. A pilot study with 20 invented questions in English, Italian and Persian; the data
+is included.
+
 ## 🛠️ Projects
 
 ### [MedSafety-Drift](https://github.com/sam34makes/medsafety-drift)
