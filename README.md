@@ -24,14 +24,32 @@ statistics and a command-line tool.
 - Research preview: no real model results or physician review yet
 - **Help wanted:** physicians and native Italian speakers to review cases
 
+### [LabProof](https://github.com/sam34makes/labproof)
+
+Did the AI read your blood test correctly? Checks a chatbot's explanation against the
+numbers in the lab report, and shows wrong statements and results it left out.
+
+- Runs in the browser and sends nothing anywhere
+- First version, tested on 80 new synthetic cases: 43 of 48 planted mistakes caught, with 6
+  false alarms on 40 correct explanations
+- Not a medical device, and not reviewed by a laboratory doctor
+
+### [RxSwarm](https://github.com/sam34makes/rxswarm)
+
+A team of small agents checks a list of medicines. Warnings taken from a label must quote
+the FDA label, and a separate check rejects any quote that isn't really there.
+
+- Covers 74 common drugs, and gives an error for a name it doesn't know
+- For research and education only. No pharmacist has reviewed it
+
 ### [DoseDiff](https://github.com/sam34makes/dosediff)
 
 Did the translation keep the dose? A Python tool with no dependencies that flags
 doses, units and numbers changed between English, Persian and Italian.
 
 - `1.000 mg` is 1 mg in English and 1000 mg in Italian. DoseDiff catches that
-- Second test round, 120 unseen synthetic pairs: 55 of 60 planted errors caught, with
-  4 false alarms on 60 correct translations
+- First run on 120 unseen synthetic pairs, with an earlier version: 55 of 60 planted
+  errors caught, with 4 false alarms on 60 correct translations
 
 ### [numglot](https://github.com/sam34makes/numglot)
 
@@ -39,7 +57,7 @@ Can your LLM grader read `2,5` and `۴۲`? A Python tool that tests whether the 
 marking AI answers can read numbers written in 15 languages.
 
 - Tested graders from 7 published evaluation tools on 2,080 cases
-- In 5 of the 7, a grader scores 0 out of 250 when correct MGSM answers use Bengali or
+- In 6 of the 7, a grader scores 0 out of 250 when correct MGSM answers use Bengali or
   Thai digits, and 250 when the same answers use English digits
 
 ### [LabDiff](https://github.com/sam34makes/LabDiff)
@@ -56,15 +74,15 @@ Did the lab results survive the export? Compares two HL7 FHIR R4 files and repor
 Is your translated README out of date? A Python tool and GitHub Action that compares a
 README with its translations: commands, versions, links and code.
 
-- Final test on 80 unseen projects: 343 of 366 planted errors caught
+- Test of version 0.1.0 on 80 unseen projects: 343 of 366 planted errors caught
 
 ### [ClinicalKit](https://github.com/sam34makes/ClinicalKit)
 
 Tested, cited medical calculators for Swift: **11 calculators** across kidney,
 heart and acute care, including eGFR (CKD-EPI 2021), QTc (Bazett, Fridericia,
 Framingham), Cockcroft-Gault, CURB-65, Wells PE, qSOFA, Glasgow Coma Scale and
-CHA₂DS₂-VASc. Every DOI is checked against Crossref, and 36 reference-value tests
-run on macOS and Linux. It's where my two worlds meet: medicine and iOS development.
+CHA₂DS₂-VASc. Every DOI is checked against Crossref, and the tests run on
+macOS and Linux. It's where my two worlds meet: medicine and iOS development.
 
 ```swift
 .package(url: "https://github.com/sam34makes/ClinicalKit", from: "0.2.0")
@@ -77,8 +95,8 @@ run on macOS and Linux. It's where my two worlds meet: medicine and iOS developm
 ### [dotenv-audit-kit](https://github.com/sam34makes/dotenv-audit-kit)
 
 A zero-dependency Python CLI and **pre-commit hook**. It catches missing,
-duplicate and unexpected `.env` keys before your app starts, and never prints
-configuration values.
+duplicate and unexpected `.env` keys before your app starts. It reports key names,
+not values.
 
 ```yaml
 # .pre-commit-config.yaml
@@ -90,7 +108,7 @@ configuration values.
 
 - Latest release: [v0.2.0](https://github.com/sam34makes/dotenv-audit-kit/releases/tag/v0.2.0)
 - CI on Linux, Windows and macOS (Python 3.10–3.15)
-- Protected `main`, pull-request workflow, Dependabot, value-free output by design
+- Protected `main`, pull-request workflow, Dependabot
 
 **Contributions welcome:** bug reports with fake `.env` files, docs fixes, and
 ideas from the [roadmap](https://github.com/sam34makes/dotenv-audit-kit/blob/main/ROADMAP.md).
@@ -111,4 +129,4 @@ prompt engineering · FHIR health data
 ## 🤝 Connect
 
 - LinkedIn: [Amir (Sam) Hashemi](https://www.linkedin.com/in/amir-hashemi-8a671a2a6/)
-- Open an issue or discussion on any of my repos
+- Open an issue on any of my repos
