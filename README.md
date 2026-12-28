@@ -95,6 +95,17 @@ configuration values.
 **Contributions welcome:** bug reports with fake `.env` files, docs fixes, and
 ideas from the [roadmap](https://github.com/sam34makes/dotenv-audit-kit/blob/main/ROADMAP.md).
 
+## 🔧 Contributions to other projects
+
+- **Merged:** [Apple coreai-models](https://github.com/apple/coreai-models/pull/722) (Swift). A
+  command-line tool silently ignored a scoring option. It now stops with a clear error.
+- **In review:** [Primer React](https://github.com/primer/react/pull/9328),
+  [OpenEMR](https://github.com/openemr/openemr/pull/16847),
+  [MIMIC Code Repository](https://github.com/MIT-LCP/mimic-code/pull/2195) and
+  [HeuDiConv](https://github.com/nipy/heudiconv/pull/924)
+
+[See all my pull requests](https://github.com/search?q=author%3Asam34makes+-user%3Asam34makes+type%3Apr&type=pullrequests)
+
 ## 🌱 How I work in open source
 
 - One focused change per pull request, with tests and clear docs
