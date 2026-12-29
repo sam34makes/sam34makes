@@ -111,12 +111,12 @@ not values.
 ```yaml
 # .pre-commit-config.yaml
 - repo: https://github.com/sam34makes/dotenv-audit-kit
-  rev: v0.2.0
+  rev: v0.3.0
   hooks:
     - id: dotenv-audit
 ```
 
-- Latest release: [v0.2.0](https://github.com/sam34makes/dotenv-audit-kit/releases/tag/v0.2.0)
+- Latest release: [v0.3.0](https://github.com/sam34makes/dotenv-audit-kit/releases/tag/v0.3.0)
 - CI on Linux, Windows and macOS (Python 3.10–3.15)
 - Protected `main`, pull-request workflow, Dependabot
 
