@@ -66,6 +66,7 @@ doses, units and numbers changed between English, Persian and Italian.
 Can your LLM grader read `2,5` and `۴۲`? A Python tool that tests whether the code
 marking AI answers can read numbers written in 15 languages.
 
+- Install from [PyPI](https://pypi.org/project/numglot/): `python -m pip install numglot`
 - Tested graders from 7 published evaluation tools on 2,080 cases
 - In 6 of the 7, a grader scores 0 out of 250 when correct MGSM answers use Bengali or
   Thai digits, and 250 when the same answers use English digits
@@ -111,12 +112,13 @@ not values.
 ```yaml
 # .pre-commit-config.yaml
 - repo: https://github.com/sam34makes/dotenv-audit-kit
-  rev: v0.3.0
+  rev: v0.3.1
   hooks:
     - id: dotenv-audit
 ```
 
-- Latest release: [v0.3.0](https://github.com/sam34makes/dotenv-audit-kit/releases/tag/v0.3.0)
+- Install from [PyPI](https://pypi.org/project/dotenv-audit-kit/): `python -m pip install dotenv-audit-kit`
+- Latest release: [v0.3.1](https://github.com/sam34makes/dotenv-audit-kit/releases/tag/v0.3.1)
 - CI on Linux, Windows and macOS (Python 3.10–3.15)
 - Protected `main`, pull-request workflow, Dependabot
 
